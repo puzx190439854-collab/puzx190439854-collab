@@ -1,16 +1,18 @@
-## Hi there 👋
+# Design. Experiment. Build.
 
-<!--
-**puzx190439854-collab/puzx190439854-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Design-led, AI-assisted development — creative tools, media workflows and interactive experiences.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does |
+| :--- | :--- |
+| [**PixelSheet**](https://github.com/puzx190439854-collab/pixel-sheet) | An offline pixel-art editor and skill for editable Excel grids, transparent PNGs and pixel-accurate round trips. |
+| [**AI Video QA**](https://github.com/puzx190439854-collab/ai-video-qa) | A Python + FFmpeg toolkit for checking video specifications, stutter, flicker and frame consistency. |
+| [**Pycnocline**](https://github.com/puzx190439854-collab/pycnocline) | A first-person deep-sea exploration concept trailer, with an offline player and reproducible editing workflow. |
+
+## Technical explorations
+
+- [Pixel-level video reconstruction and media integrity experiments](https://github.com/puzx190439854-collab/pixel-sheet/tree/main/research/2026-12-22-23) — methods, measurements, limitations and lessons learned.
+- [PixelSheet example and editor](https://github.com/puzx190439854-collab/pixel-sheet#pixel-sheet--方格画室) · [Pycnocline trailer](https://github.com/puzx190439854-collab/pycnocline#密度跃层--pycnocline)
+
+Build ideas. Test assumptions. Document failures. Iterate.

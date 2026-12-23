@@ -13,6 +13,6 @@ Design-led, AI-assisted development — creative tools, media workflows and inte
 ## Technical explorations
 
 - [Pixel-level video reconstruction and media integrity experiments](https://github.com/puzx190439854-collab/pixel-sheet/tree/main/research/2026-12-22-23) — methods, measurements, limitations and lessons learned.
-- [PixelSheet example and editor](https://github.com/puzx190439854-collab/pixel-sheet#pixel-sheet--方格画室) · [Pycnocline trailer](https://github.com/puzx190439854-collab/pycnocline#密度跃层--pycnocline)
+- [PixelSheet example workbook](https://github.com/puzx190439854-collab/pixel-sheet/blob/main/examples/moon.xlsx) · [Pycnocline — watch the 60-second trailer](https://raw.githubusercontent.com/puzx190439854-collab/pycnocline/main/media/pycnocline.mp4)
 
 Build ideas. Test assumptions. Document failures. Iterate.
